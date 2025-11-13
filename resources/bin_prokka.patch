@@ -1,0 +1,17 @@
+diff --git a/prokka-1.14.6/bin/prokka b/prokka-1.14.6/bin/prokka
+index d92551e..0910766 100755
+--- a/prokka-1.14.6/bin/prokka
++++ b/prokka-1.14.6/bin/prokka
+@@ -165,12 +165,6 @@ my %tools = (
+     MINVER  => "2.8",
+     NEEDED  => 0,  # only if --proteins used
+   },
+-  'tbl2asn' => {
+-    GETVER  => "tbl2asn - | grep '^tbl2asn'",
+-    REGEXP  => qr/tbl2asn\s+($BIDEC)/,
+-    MINVER  => "24.3",
+-    NEEDED  => 1,
+-  },
+   # now just the standard unix tools we need
+   'grep'    => { NEEDED=>1 },  # yes, we need this before we can test versions :-/
+   'egrep'   => { NEEDED=>1 },
